@@ -1,0 +1,45 @@
+{
+    "project": "ProductIQ",
+    "dataset": "Amazon Reviews 2023",
+    "source": "https://amazon-reviews-2023.github.io/",
+    "categories": [
+        "All_Beauty",
+        "Arts_Crafts_and_Sewing",
+        "Cell_Phones_and_Accessories",
+        "Electronics",
+        "Musical_Instruments",
+        "Toys_and_Games"
+    ],
+    "sample_size_per_category": 5000,
+    "shuffle_buffer": 10000,
+    "random_seed": 42,
+    "category_counts": {
+        "All_Beauty": {
+            "products": 5000,
+            "reviews": 5000
+        },
+        "Arts_Crafts_and_Sewing": {
+            "products": 5000,
+            "reviews": 5000
+        },
+        "Cell_Phones_and_Accessories": {
+            "products": 5000,
+            "reviews": 5000
+        },
+        "Electronics": {
+            "products": 5000,
+            "reviews": 5000
+        },
+        "Musical_Instruments": {
+            "products": 5000,
+            "reviews": 5000
+        },
+        "Toys_and_Games": {
+            "products": 5000,
+            "reviews": 5000
+        }
+    },
+    "total_products": 30000,
+    "total_reviews": 30000,
+    "collected_at_utc": "2026-10-31T15:52:21.076001+00:00"
+}
